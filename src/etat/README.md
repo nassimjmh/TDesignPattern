@@ -4,7 +4,7 @@
 
 ## Intention
 
-Permettre à un objet de **modifier son comportement quand son état interne change** : l'objet semble changer de classe. Chaque état devient une classe, et les `if` / `switch` sur l'état disparaissent.
+Permettre de modifier le comportement d'un objet lorsque son état interne change.
 
 Famille : **comportement**.
 
