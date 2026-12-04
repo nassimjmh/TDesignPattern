@@ -4,7 +4,11 @@
 
 ## Intention
 
-Définir une famille d'algorithmes, encapsuler chacun d'eux et les rendre interchangeables : l'algorithme peut varier indépendamment des clients qui l'utilisent.
+Définir une **famille d'algorithmes**, **encapsuler** chacun d'eux, et les rendre **interchangeables**.
+
+Utiliser différents algorithmes **identiques sur le plan conceptuel** en fonction du **contexte**.
+
+Permettre aux algorithmes d'**évoluer indépendamment des clients** qui les utilisent.
 
 Famille : **comportement**.
 
