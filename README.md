@@ -16,7 +16,8 @@ Chaque package contient le corrigé du TD correspondant, un `Main`, et un `READM
 | Observateur | [observateur](src/observateur/README.md) | TD5 |
 | Itérateur | [iterator](src/iterator/README.md) | TD6 |
 | Visiteur | [visiteur](src/visiteur/README.md) | TD6 |
-| État | [etat](src/etat/README.md) | TD7 (sans corrigé : ma proposition) |
+| État | [etat](src/etat/README.md) | TD7 |
+| Stratégie | [strategie](src/strategie/README.md) | TD7 |
 
 ---
 
